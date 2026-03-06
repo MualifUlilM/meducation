@@ -8,7 +8,7 @@ import { FaseProgress } from '@/components/dashboard/FaseProgress'
 import { RecentActivity } from '@/components/dashboard/RecentActivity'
 import { FaseCard } from '@/components/belajar/FaseCard'
 import Link from 'next/link'
-import { ArrowRight, BookOpen } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 export default async function DashboardPage() {
   const supabase = await createClient()

@@ -9,7 +9,7 @@ import { QuizContainer } from '@/components/quiz/QuizContainer'
 import { BodyMap } from '@/components/belajar/BodyMap'
 import { Badge } from '@/components/ui/Badge'
 import Link from 'next/link'
-import { ChevronLeft, Clock, Star, CheckCircle2 } from 'lucide-react'
+import { Clock, Star, CheckCircle2 } from 'lucide-react'
 
 interface Props {
   params: Promise<{ faseSlug: string; topikSlug: string }>
